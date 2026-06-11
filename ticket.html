@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket de Réservation</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .ticket-container{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:40px 20px;
+        }
+
+        .ticket{
+            width:700px;
+            background:#fff;
+            border-radius:15px;
+            overflow:hidden;
+            box-shadow:0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .ticket-header{
+            background:#2c3e50;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        .ticket-header h1{
+            margin:0;
+        }
+
+        .ticket-body{
+            padding:30px;
+        }
+
+        .info{
+            display:flex;
+            justify-content:space-between;
+            margin-bottom:15px;
+            border-bottom:1px dashed #ccc;
+            padding-bottom:10px;
+        }
+
+        .info span:first-child{
+            font-weight:bold;
+            color:#2c3e50;
+        }
+
+        .success{
+            text-align:center;
+            background:#e8f5e9;
+            color:#2e7d32;
+            padding:15px;
+            border-radius:8px;
+            margin-bottom:20px;
+            font-weight:bold;
+        }
+
+        .ticket-footer{
+            text-align:center;
+            padding:20px;
+            background:#f5f5f5;
+        }
+
+        .btn-print{
+            background:#3498db;
+            color:white;
+            border:none;
+            padding:12px 25px;
+            border-radius:6px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        .btn-print:hover{
+            background:#2980b9;
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+    <div class="logo">
+        <img src="logo.png" alt="logo">
+        <span>TransportSI</span>
+    </div>
+
+    <div class="actions">
+        <a href="index.html" class="btn">Accueil</a>
+        <a href="trajets.html" class="btn">Trajets</a>
+    </div>
+
+</header>
+
+<div class="ticket-container">
+
+    <div class="ticket">
+
+        <div class="ticket-header">
+            <h1>🎫 Ticket de Réservation</h1>
+            <p>TransportSI - Gestion des transports</p>
+        </div>
+
+        <div class="ticket-body">
+
+            <div class="success">
+                Réservation confirmée avec succès !
+            </div>
+
+            <div class="info">
+                <span>N° Ticket :</span>
+                <span>TSI-2026-001</span>
+            </div>
+
+            <div class="info">
+                <span>Nom du client :</span>
+                <span>Viviane Galley</span>
+            </div>
+
+            <div class="info">
+                <span>Départ :</span>
+                <span>Lomé</span>
+            </div>
+
+            <div class="info">
+                <span>Destination :</span>
+                <span>Kpalimé</span>
+            </div>
+
+            <div class="info">
+                <span>Date :</span>
+                <span>15/08/2026</span>
+            </div>
+
+            <div class="info">
+                <span>Heure :</span>
+                <span>08h00</span>
+            </div>
+
+            <div class="info">
+                <span>Type de transport :</span>
+                <span>Mini Bus</span>
+            </div>
+
+            <div class="info">
+                <span>Chauffeur :</span>
+                <span>Kossi Mensah</span>
+            </div>
+
+            <div class="info">
+                <span>Téléphone chauffeur :</span>
+                <span>90 00 00 00</span>
+            </div>
+
+            <div class="info">
+                <span>Véhicule :</span>
+                <span>Toyota Yaris</span>
+            </div>
+
+            <div class="info">
+                <span>Immatriculation :</span>
+                <span>TG-1234-AA</span>
+            </div>
+
+        </div>
+
+        <div class="ticket-footer">
+            <button class="btn-print" onclick="window.print()">
+                Imprimer le ticket
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

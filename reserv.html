@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+    <div class="logo">
+        <img src="logo.png" alt="logo">
+        <span>TransportSI</span>
+    </div>
+
+    <div class="actions">
+        <a href="index.html" class="btn">Accueil</a>
+        <a href="contact.html" class="btn">Contact</a>
+    </div>
+
+</header>
+
+<!-- FORMULAIRE -->
+<section class="booking">
+
+    <div class="booking-box">
+
+        <h1>Réserver un trajet</h1>
+
+        <form>
+
+    <label>Nom complet</label>
+    <input type="text" id="nom" placeholder="Votre nom" required>
+
+    <label>Départ</label>
+    <input type="text" id="depart" placeholder="Lieu de départ" required>
+
+    <label>Destination</label>
+    <input type="text" id="destination" placeholder="Lieu d'arrivée" required>
+
+    <label>Type de transport</label>
+    <select id="vehicule">
+    <option>Taxi</option>
+    <option>Taxi Climatisé</option>
+    <option>Bus</option>
+    <option>Minibus</option>
+</select>
+
+<label>Date</label>
+<input type="date" id="date">
+
+<label>Heure</label>
+<input type="time" id="heure">
+
+
+    <button type="button" onclick="afficherQuestion()">
+    Confirmer la réservation
+</button>
+
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- Fenêtre de confirmation -->
+<div id="confirmationBox" style="
+display:none;
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 0 15px rgba(0,0,0,0.3);
+text-align:center;
+width:350px;
+z-index:1000;
+">
+
+    <h2>Réservation confirmée !</h2>
+
+    <p><strong>Chauffeur :</strong> Kossi Mensah</p>
+    <p><strong>Téléphone :</strong> 90 00 00 00</p>
+    <p><strong>Véhicule :</strong> Toyota Yaris</p>
+    <p><strong>Immatriculation :</strong> TG-1234-AA</p>
+
+    <p>Merci pour votre confiance.</p>
+
+    <button onclick="allerAuTicket()">OK</button>
+
+</div>
+
+<script>
+function afficherQuestion() {
+
+    let nom = document.getElementById("nom").value;
+    let depart = document.getElementById("depart").value;
+    let destination = document.getElementById("destination").value;
+
+    if(nom === "" || depart === "" || destination === "") {
+        alert("Veuillez remplir tous les champs obligatoires.");
+        return;
+    }
+
+    document.getElementById("confirmationBox").style.display = "block";
+}
+
+function allerAuTicket() {
+    window.location.href = "ticket.html";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trajets Disponibles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <img src="logo.png" alt="Logo">
+            <span>TransportSI</span>
+        </div>
+
+        <div class="actions">
+            <a href="index.html" class="btn">Accueil</a>
+            <a href="contact.html" class="btn">Contact</a>
+            <a href="apropos.html" class="btn">À propos</a>
+        </div>
+
+    </header>
+
+    <!-- TITRE -->
+
+
+        <!-- Recherchez TRAJETS -->
+
+<section class="trajets-header">
+
+    <h1>Nos Trajets Disponibles</h1>
+    <p>Trouvez rapidement votre trajet.</p>
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Rechercher un trajet...">
+        <p id="noResult" class="no-result">Aucun trajet trouvé</p>
+
+        <button onclick="searchTrajet()">
+            Rechercher
+        </button>
+    </div>
+
+     <div id="suggestions" class="suggestions"></div>
+
+</section>
+
+
+    <!-- TRAJETS -->
+    <section class="trajets">
+
+        <div class="trajets-grid">
+
+            <!-- Trajet 1 -->
+            <div class="trajet-card">
+                <img src="kenzo.jpeg" alt="Bus VIP">
+
+                <h3>Mini Bus</h3>
+                <p><strong>Départ :</strong> Lomé</p>
+                <p><strong>Destination :</strong> Kpalimé</p>
+                <p><strong>Heure :</strong> 08h00</p>
+                <p><strong>Places :</strong> 12</p>
+
+                <a href="reserv.html" class="reserve-btn">Réserver </a>
+            </div>
+
+            <!-- Trajet 2 -->
+            <div class="trajet-card">
+                <img src="taxis.jpg" alt="Mini Bus">
+
+                <h3>Kenzo</h3>
+                <p><strong>Départ :</strong> Lomé</p>
+                <p><strong>Destination :</strong> Dapaong</p>
+                <p><strong>Heure :</strong> 09h30</p>
+                <p><strong>Places :</strong> 14</p>
+
+                <a href="reserv.html" class="reserve-btn">
+                    Réserver
+                </a>
+            </div>
+
+            <!-- Trajet 3 -->
+            <div class="trajet-card">
+                <img src="sotral.jpg" alt="Bus Étudiant">
+
+                <h3>Bus étudiant</h3>
+                <p><strong>Départ :</strong>Avédji</p>
+                <p><strong>Destination :</strong>Campus sud</p>
+                <p><strong>Heure :</strong> 11h00</p>
+                <p><strong>Places :</strong> +30</p>
+
+                <a href="reserv.html" class="reserve-btn">
+                    Réserver
+                </a>
+            </div>
+
+            <div class="trajet-card">
+                <img src="sotr.jpg" alt="Bus Étudiant">
+
+                <h3>Bus ville</h3>
+                <p><strong>Départ :</strong> Agoe</p>
+                <p><strong>Destination :</strong> Assiganmé</p>
+                <p><strong>Heure :</strong> 07h00</p>
+                <p><strong>Places :</strong> +25</p>
+
+                <a href="reserv.html" class="reserve-btn">
+                    Réserver
+                </a>
+            </div>
+
+            <div class="trajet-card">
+                <img src="V5.png" alt="Bus Étudiant">
+
+                <h3>Bus ville</h3>
+                <p><strong>Départ :</strong> Légbassito</p>
+                <p><strong>Destination :</strong> Atikoumé</p>
+                <p><strong>Heure :</strong> 11h00</p>
+                <p><strong>Places :</strong> +30</p>
+
+                <a href="#" class="reserve-btn" onclick="trajetIndisponible()">Réserver</a>
+            </div>
+            <div class="trajet-card">
+                <img src="V6.png" alt="Bus Étudiant">
+
+                <h3>Bus ville</h3>
+                <p><strong>Départ :</strong> Légbassito</p>
+                <p><strong>Destination :</strong> Atikoumé</p>
+                <p><strong>Heure :</strong> 11h00</p>
+                <p><strong>Places :</strong> +30</p>
+
+                <a href="reserv.html" class="reserve-btn">
+                    Réserver
+                </a>
+            </div>
+
+            <div class="trajet-card">
+                <img src="V5.png" alt="Bus Étudiant">
+
+                <h3>Bus ville</h3>
+                <p><strong>Départ :</strong> Légbassito</p>
+                <p><strong>Destination :</strong> Atikoumé</p>
+                <p><strong>Heure :</strong> 11h00</p>
+                <p><strong>Places :</strong> +30</p>
+
+                <a href="#" class="reserve-btn" onclick="trajetIndisponible()">Réserver</a>
+
+            </div>
+
+            <div class="trajet-card">
+                <img src="taxis.jpg" alt="Bus Étudiant">
+
+                <h3>Bus ville</h3>
+                <p><strong>Départ :</strong> Légbassito</p>
+                <p><strong>Destination :</strong> Atikoumé</p>
+                <p><strong>Heure :</strong> 11h00</p>
+                <p><strong>Places :</strong> +30</p>
+
+                <a href="#" class="reserve-btn" onclick="trajetIndisponible()">Réserver</a>
+            </div>
+
+            <div class="trajet-card">
+                <img src="bagage.png" alt="Bus Étudiant">
+
+                <h3>Bus ville</h3>
+                <p><strong>Départ :</strong> Légbassito</p>
+                <p><strong>Destination :</strong> Atikoumé</p>
+                <p><strong>Heure :</strong> 11h00</p>
+                <p><strong>Places :</strong> +30</p>
+
+                <a href="reserv.html" class="reserve-btn">
+                    Réserver
+                </a>
+            </div>
+
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-section">
+            <h3>TransportSI</h3>
+            <p>
+                Solution de gestion des transports,
+                réservation de trajets et suivi des véhicules.
+            </p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Navigation</h3>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="trajets.html">Trajets</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>Légal</h3>
+            <ul>
+                <li><a href="#">Politique de confidentialité</a></li>
+                <li><a href="#">Conditions d'utilisation</a></li>
+                <li><a href="#">Mentions légales</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>Contact</h3>
+            <p>📍 Lomé, Togo</p>
+            <p>📧 contact@transportsi.com</p>
+            <p>📞 +228 XX XX XX XX</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 TransportSI - Tous droits réservés</p>
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+function trajetIndisponible() {
+    alert(
+        "Trajet indisponible !\n\n" +
+        "Le véhicule ou le chauffeur affecté à ce trajet est actuellement en service.\n\n" +
+        "Veuillez choisir un autre trajet disponible ou réessayer plus tard."
+    );
+}
+</script>
+
+</body>
+</html>

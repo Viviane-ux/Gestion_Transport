@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion des chauffeurs</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .container{
+            padding: 30px;
+        }
+
+        h1{
+            text-align:center;
+            margin-bottom:20px;
+            color:#333;
+        }
+
+        .table-box{
+            width:100%;
+            overflow-x:auto;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            background:white;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+            border-radius:10px;
+            overflow:hidden;
+        }
+
+        th, td{
+            padding:12px;
+            text-align:center;
+            border-bottom:1px solid #eee;
+        }
+
+        th{
+            background:#2c3e50;
+            color:white;
+        }
+
+        tr:hover{
+            background:#f5f5f5;
+        }
+
+        .status{
+            padding:5px 10px;
+            border-radius:5px;
+            color:white;
+            font-size:13px;
+        }
+
+        .dispo{
+            background:green;
+        }
+
+        .course{
+            background:orange;
+        }
+
+        .btn{
+            padding:6px 10px;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+            background:#3498db;
+            color:white;
+        }
+
+        .btn:hover{
+            background:#2980b9;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+    <div class="logo">
+        <img src="logo.png" alt="logo">
+        <span>TransportSI</span>
+    </div>
+
+    <div class="actions">
+        <a href="index.html" class="btn">Accueil</a>
+        <a href="trajets.html" class="btn">Trajets</a>
+        <a href="vehicules.html" class="btn">Véhicules</a>
+    </div>
+
+</header>
+
+<!-- CONTENT -->
+<div class="container">
+
+    <h1>Gestion des Chauffeurs</h1>
+
+    <div class="table-box">
+
+        <table>
+            <tr>
+                <th>Nom du chauffeur</th>
+                <th>Téléphone</th>
+                <th>Permis</th>
+                <th>Statut</th>
+                <th>Trajet assigné</th>
+                <th>Action</th>
+            </tr>
+
+            <tr>
+                <td>Kossi Mensah</td>
+                <td>90 00 00 00</td>
+                <td>B</td>
+                <td><span class="status dispo">Disponible</span></td>
+                <td>Aucun</td>
+                <td><button class="btn">Assigner</button></td>
+            </tr>
+
+            <tr>
+                <td>Kodjo Amegan</td>
+                <td>91 11 11 11</td>
+                <td>D</td>
+                <td><span class="status course">En course</span></td>
+                <td>Lomé → Kara</td>
+                <td><button class="btn">Voir</button></td>
+            </tr>
+
+            <tr>
+                <td>Adjoa Koffi</td>
+                <td>92 22 22 22</td>
+                <td>B</td>
+                <td><span class="status dispo">Disponible</span></td>
+                <td>Aucun</td>
+                <td><button class="btn">Assigner</button></td>
+            </tr>
+
+            <tr>
+                <td>Amouzou Koffi</td>
+                <td>93 33 33 33</td>
+                <td>B</td>
+                <td><span class="status dispo">Disponible</span></td>
+                <td>Aucun</td>
+                <td><button class="btn">Assigner</button></td>
+            </tr>
+
+            <tr>
+                <td>Essi Akakpo</td>
+                <td>94 44 44 44</td>
+                <td>D</td>
+                <td><span class="status course">En course</span></td>
+                <td>Lomé → Kpalimé</td>
+                <td><button class="btn">Voir</button></td>
+            </tr>
+
+            <tr>
+                <td>Komla Ayivi</td>
+                <td>95 55 55 55</td>
+                <td>B</td>
+                <td><span class="status dispo">Disponible</span></td>
+                <td>Aucun</td>
+                <td><button class="btn">Assigner</button></td>
+            </tr>
+
+            <tr>
+                <td>Agbessi Yao</td>
+                <td>96 66 66 66</td>
+                <td>D</td>
+                <td><span class="status course">En course</span></td>
+                <td>Lomé → Aného</td>
+                <td><button class="btn">Voir</button></td>
+            </tr>
+
+            <tr>
+                <td>Mawuli Koffi</td>
+                <td>97 77 77 77</td>
+                <td>B</td>
+                <td><span class="status dispo">Disponible</span></td>
+                <td>Aucun</td>
+                <td><button class="btn">Assigner</button></td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+
+</body>
+</html>
